@@ -2,9 +2,9 @@
 
 # SuperDummy
 
-**0.2.3 — Forge Edition**
+**0.3.0 — AI Builder Preview**
 
-*Build from a 3D reference, reuse entire sections and check structural support.*
+*Build, review and refine 7 Days to Die prefabs with optional AI assistance.*
 
 <table>
   <tr>
@@ -17,7 +17,7 @@
   </tr>
 </table>
 
-*A small example prefab in the editor and in a generated game world. Click either image for the full-size view.*
+*A prefab built in an earlier version, shown in the editor and in a generated game world. Click either image for the full-size view.*
 
 [![Total GitHub downloads](https://img.shields.io/github/downloads/xvgray/superdummy-releases/total?style=flat-square&label=downloads&color=2EA44F&logo=github)](https://github.com/xvgray/superdummy-releases/releases)
 [![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white)](#what-you-need)
@@ -32,9 +32,9 @@ A prefab, also called a POI, is a building or place the game can put in its worl
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-x64-2EA44F?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/xvgray/superdummy-releases/releases/latest)
 
-[0.3.0 preview](#preview-superdummy-030) · [What's new](#whats-new-in-023) · [First steps](#start-in-a-few-minutes) · [What can I make?](#what-you-can-do) · [Roadmap](ROADMAP.md) · [Report an issue](https://github.com/xvgray/superdummy-releases/issues) · [Support development](https://buymeacoffee.com/bullrider)
+[What's new](#whats-new-in-030) · [First steps](#start-in-a-few-minutes) · [What can I make?](#what-you-can-do) · [Roadmap](ROADMAP.md) · [Report an issue](https://github.com/xvgray/superdummy-releases/issues) · [Support development](https://buymeacoffee.com/bullrider)
 
-**Coming in 0.3.0** · [Watch the introduction on YouTube](https://youtu.be/zYsxpNpXp-k)
+**New in 0.3.0** · [Watch the introduction on YouTube](https://youtu.be/zYsxpNpXp-k)
 
 **Windows 10/11, 64-bit · Requires your own 7 Days to Die installation · No game assets included**
 
@@ -43,7 +43,7 @@ A prefab, also called a POI, is a building or place the game can put in its worl
 > [!IMPORTANT]
 > **Please save your work often.** This version is still in development and may contain bugs. There is **no emergency autosave or recovery after a crash**. Unsaved work can be lost if the program closes unexpectedly. Use **Ctrl+S** regularly and **Save Prefab As…** to keep separate copies before major changes.
 
-## Preview SuperDummy 0.3.0
+## What's new in 0.3.0
 
 See a prefab take shape from an empty plot. The walkthrough follows a small timber workshop from its first AI sketch to a furnished, abandoned building.
 
@@ -51,7 +51,7 @@ See a prefab take shape from an empty plot. The walkthrough follows a small timb
 - **Find the right blocks.** Browse the shape atlas or search 15,384 starter descriptions in the AI block index. The starter descriptions are available offline.
 - **Finish by hand.** Fill selected blocks from the Paint context menu and extend the selection above or below the prefab when you need more room.
 
-[Watch the 0.3.0 walkthrough on YouTube](https://youtu.be/zYsxpNpXp-k)
+[0.3.0 release notes](https://github.com/xvgray/superdummy-releases/releases/tag/v0.3.0) · [Watch the 0.3.0 walkthrough on YouTube](https://youtu.be/zYsxpNpXp-k)
 
 ## What's new in 0.2.3
 
@@ -84,7 +84,7 @@ SuperDummy reads blocks, models and textures from your own game installation. It
 - **Reference import uses GLB with embedded geometry.** Supported PNG/JPEG textures can be embedded or stored beside the model. Some large files can be imported without textures when their geometry fits the limits.
 - **Very large prefabs may have problems loading or being edited.** They can take a long time to open, use a lot of memory or become slow to work with. Save often and keep separate copies of important projects.
 
-Water editing and emergency autosave/crash recovery are also unavailable, as noted above. Version 0.2 may still contain bugs; please keep that in mind when working on a large or important build.
+Water editing and emergency autosave/crash recovery are also unavailable, as noted above. SuperDummy may still contain bugs; please keep that in mind when working on a large or important build.
 
 ## Start in a few minutes
 
@@ -98,7 +98,7 @@ The default local prefab folder is `%APPDATA%\7DaysToDie\LocalPrefabs`; you can 
 
 > **Download the named Windows ZIP, not GitHub's automatic “Source code” archives.** This repository contains public release documentation, not the application source.
 
-When updating, unpack the new version into a separate folder so old program files are not mixed with the new ones. Your saved local prefabs and application preferences stay in their own folders.
+When updating, unpack the new version into a separate folder so old program files are not mixed with the new ones. Your saved local prefabs and application preferences stay in their own folders. To keep your own block descriptions from 0.3.0 onward, copy the `block_descriptions.v1.json` file beside the old EXE to the new folder.
 
 ### A few useful controls
 

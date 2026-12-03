@@ -32,7 +32,9 @@ A prefab, also called a POI, is a building or place the game can put in its worl
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-x64-2EA44F?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/xvgray/superdummy-releases/releases/latest)
 
-[What's new](#whats-new-in-023) · [First steps](#start-in-a-few-minutes) · [What can I make?](#what-you-can-do) · [Roadmap](ROADMAP.md) · [Report an issue](https://github.com/xvgray/superdummy-releases/issues) · [Support development](https://buymeacoffee.com/bullrider)
+[0.3.0 preview](#preview-superdummy-030) · [What's new](#whats-new-in-023) · [First steps](#start-in-a-few-minutes) · [What can I make?](#what-you-can-do) · [Roadmap](ROADMAP.md) · [Report an issue](https://github.com/xvgray/superdummy-releases/issues) · [Support development](https://buymeacoffee.com/bullrider)
+
+**Coming in 0.3.0** · [Watch the introduction on YouTube](https://youtu.be/zYsxpNpXp-k)
 
 **Windows 10/11, 64-bit · Requires your own 7 Days to Die installation · No game assets included**
 
@@ -40,6 +42,16 @@ A prefab, also called a POI, is a building or place the game can put in its worl
 
 > [!IMPORTANT]
 > **Please save your work often.** This version is still in development and may contain bugs. There is **no emergency autosave or recovery after a crash**. Unsaved work can be lost if the program closes unexpectedly. Use **Ctrl+S** regularly and **Save Prefab As…** to keep separate copies before major changes.
+
+## Preview SuperDummy 0.3.0
+
+See a prefab take shape from an empty plot. The walkthrough follows a small timber workshop from its first AI sketch to a furnished, abandoned building.
+
+- **Build with an AI sketch.** Use the built-in AI Builder or connect an external agent through local MCP. Review the sketch in Studio before applying it as one Undo step.
+- **Find the right blocks.** Browse the shape atlas or search 15,384 starter descriptions in the AI block index. The starter descriptions are available offline.
+- **Finish by hand.** Fill selected blocks from the Paint context menu and extend the selection above or below the prefab when you need more room.
+
+[Watch the 0.3.0 walkthrough on YouTube](https://youtu.be/zYsxpNpXp-k)
 
 ## What's new in 0.2.3
 
